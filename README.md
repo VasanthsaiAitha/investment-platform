@@ -24,7 +24,7 @@ docs/
 From the workspace root:
 
 ```powershell
-cd C:\Users\aitha\Documents\vanguard-investment-platform
+cd C:\Users\aitha\Documents\investment-platform
 npm run serve:api
 npm run serve:portfolio
 npm run serve:market

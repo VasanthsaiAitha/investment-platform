@@ -1,5 +1,5 @@
 import { createContext, useContext, useMemo, useReducer, type ReactNode } from 'react';
-import type { DashboardPreferences, User, UserRole } from '@vanguard-investment-platform/shared-types';
+import type { DashboardPreferences, User, UserRole } from '@investment-platform/shared-types';
 
 type AuthState = Readonly<{
   user: User;

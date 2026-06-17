@@ -1,5 +1,5 @@
 {
-  "name": "@vanguard-investment-platform/shared-utils",
+  "name": "@investment-platform/shared-utils",
   "version": "0.0.1",
   "private": true,
   "type": "commonjs",

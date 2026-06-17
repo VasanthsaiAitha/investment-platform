@@ -1,7 +1,7 @@
 import cors from 'cors';
 import express from 'express';
 import path from 'node:path';
-import type { DashboardPreferences, Holding, MarketQuote, User } from '@vanguard-investment-platform/shared-types';
+import type { DashboardPreferences, Holding, MarketQuote, User } from '@investment-platform/shared-types';
 
 const host = process.env.HOST ?? (process.env.NODE_ENV === 'production' ? '0.0.0.0' : 'localhost');
 const port = process.env.PORT ? Number(process.env.PORT) : 3000;

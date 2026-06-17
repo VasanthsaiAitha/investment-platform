@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
-import type { MarketQuote } from '@vanguard-investment-platform/shared-types';
-import { ErrorBanner, Loader, Table, type Column } from '@vanguard-investment-platform/ui-components';
-import { formatCurrency, formatSignedCurrency, useFetch } from '@vanguard-investment-platform/shared-utils';
+import type { MarketQuote } from '@investment-platform/shared-types';
+import { ErrorBanner, Loader, Table, type Column } from '@investment-platform/ui-components';
+import { formatCurrency, formatSignedCurrency, useFetch } from '@investment-platform/shared-utils';
 import styles from './app.module.css';
 
 export function App() {

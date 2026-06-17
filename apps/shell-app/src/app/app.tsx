@@ -1,7 +1,7 @@
 import React, { Suspense, useState, type FormEvent } from 'react';
 import { Link, NavLink, Route, Routes } from 'react-router-dom';
-import { AuthProvider, useAuth } from '@vanguard-investment-platform/auth';
-import { ErrorBanner, Loader } from '@vanguard-investment-platform/ui-components';
+import { AuthProvider, useAuth } from '@investment-platform/auth';
+import { ErrorBanner, Loader } from '@investment-platform/ui-components';
 import styles from './app.module.css';
 
 const PortfolioApp = React.lazy(() => import('portfolio_mf/App'));

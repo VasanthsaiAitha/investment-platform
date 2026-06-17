@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState } from 'react';
-import type { Holding, SortState } from '@vanguard-investment-platform/shared-types';
-import { Button, ErrorBanner, Loader, Table, type Column } from '@vanguard-investment-platform/ui-components';
-import { formatCurrency, useFetch } from '@vanguard-investment-platform/shared-utils';
+import type { Holding, SortState } from '@investment-platform/shared-types';
+import { Button, ErrorBanner, Loader, Table, type Column } from '@investment-platform/ui-components';
+import { formatCurrency, useFetch } from '@investment-platform/shared-utils';
 import styles from './app.module.css';
 
 const pageSize = 4;
